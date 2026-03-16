@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustentabilidade no Paraná - Versão Especial</title>
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- PARTICULAS FLUTUANTES (efeito especial) -->
+    <div class="particulas" id="particulas"></div>
+
+    <!-- CABEÇALHO COM EFEITO GLASSMORPHISM -->
+    <header class="cabecalho">
+        <nav class="menu">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span class="logo-texto">Equilíbrio Sustentável</span>
+            </div>
+            <ul class="menu-lista">
+                <li><a href="#inicio" class="menu-link"><i class="fas fa-home"></i> Início</a></li>
+                <li><a href="#cenario" class="menu-link"><i class="fas fa-map"></i> Cenário</a></li>
+                <li><a href="#agricultura" class="menu-link"><i class="fas fa-tractor"></i> Agricultura</a></li>
+                <li><a href="#industria" class="menu-link"><i class="fas fa-industry"></i> Indústria</a></li>
+                <li><a href="#humano" class="menu-link"><i class="fas fa-users"></i> Fator Humano</a></li>
+                <li><a href="#tecnologia" class="menu-link"><i class="fas fa-microchip"></i> Tecnologia</a></li>
+                <li><a href="#conclusao" class="menu-link"><i class="fas fa-check-circle"></i> Conclusão</a></li>
+            </ul>
+            <div class="menu-hamburguer" onclick="toggleMenu()">
+                <span class="barra"></span>
+                <span class="barra"></span>
+                <span class="barra"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SLIDE 1: INÍCIO COM IMAGEM DE FUNDO -->
+        <section id="inicio" class="section inicio">
+            <div class="parallax-bg"></div>
+            <div class="container">
+                <div class="inicio-conteudo">
+                    <h1 class="titulo-principal animate-pop">
+                        EQUILÍBRIO SUSTENTÁVEL
+                        <span>PRODUZIR MAIS, POLUIR MENOS</span>
+                    </h1>
+                    <p class="subtitulo animate-slide">O desafio e as oportunidades do Paraná no século XXI</p>
+                    
+                    <!-- IMAGEM DESTAQUE -->
+                    <div class="imagem-destaque">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Campos do Paraná" class="img-fluid">
+                        <div class="overlay-destaque">
+                            <p>Paraná: líder em sustentabilidade</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3D INTERATIVO -->
+                    <div class="card-3d" onclick="girarCard(this)">
+                        <div class="card-3d-inner">
+                            <div class="card-3d-frente">
+                                <i class="fas fa-seedling"></i>
+                                <h3>Clique aqui!</h3>
+                                <p>🌱 Descubra o futuro sustentável</p>
+                            </div>
+                            <div class="card-3d-tras">
+                                <i class="fas fa-recycle"></i>
+                                <h3>Você é parte da mudança!</h3>
+                                <p>Juntos podemos fazer a diferença</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 2: CENÁRIO PARANAENSE COM CARDS FLUTUANTES -->
+        <section id="cenario" class="section cenario">
+            <div class="container">
+                <h2 class="titulo-secao"><i class="fas fa-map-marked-alt"></i> O CENÁRIO PARANAENSE</h2>
+                <div class="card-container">
+                    <!-- Card 1 com imagem -->
+                    <div class="card-flutuante" onclick="explodirEfeito(this)">
+                        <div class="card-imagem">
+                            <img src="https://images.unsplash.com/photo-1464226180484-4a9b3c2e9a8d?w=400" alt="Produção de grãos">
+                            <div class="card-overlay">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                        </div>
+                        <div class="card-conteudo">
+                            <h3>CONTEXTO</h3>
+                            <p>Somos um dos maiores produtores de grãos e proteína animal do Brasil.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 com imagem -->
+                    <div class="card-flutuante" onclick="explodirEfeito(this)">
+                        <div class="card-imagem">
+                            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400" alt="Mata Atlântica">
+                            <div class="card-overlay">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                        </div>
+                        <div class="card-conteudo">
+                            <h3>CONFLITO</h3>
+                            <p>Como expandir sem comprometer a Mata Atlântica e os rios Iguaçu e Tibagi?</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 com imagem -->
+                    <div class="card-flutuante" onclick="explodirEfeito(this)">
+                        <div class="card-imagem">
+                            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400" alt="Equilíbrio">
+                            <div class="card-overlay">
+                                <i class="fas fa-balance-scale"></i>
+                            </div>
+                        </div>
+                        <div class="card-conteudo">
+                            <h3>META</h3>
+                            <p>Romper a ideia de que "ou se produz, ou se preserva". O futuro exige os dois.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 3: AGRICULTURA SUSTENTÁVEL COM GALERIA -->
+        <section id="agricultura" class="section agricultura">
+            <div class="container">
+                <h2 class="titulo-secao"><i class="fas fa-tractor"></i> AGRICULTURA SUSTENTÁVEL</h2>
+                <div class="galeria-grid">
+                    <!-- Item 1 com imagem -->
+                    <div class="galeria-item" onclick="zoomImagem(this)">
+                        <div class="galeria-imagem">
+                            <img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?w=600" alt="Drone na agricultura">
+                            <div class="galeria-overlay">
+                                <h3>Agricultura de Precisão</h3>
+                                <p>Drones e sensores para aplicar insumos apenas onde necessário</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 com imagem -->
+                    <div class="galeria-item" onclick="zoomImagem(this)">
+                        <div class="galeria-imagem">
+                            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600" alt="Plantio direto">
+                            <div class="galeria-overlay">
+                                <h3>Plantio Direto</h3>
+                                <p>Técnica paranaense que mantém palha no solo evitando erosão</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 extra com imagem -->
+                    <div class="galeria-item" onclick="zoomImagem(this)">
+                        <div class="galeria-imagem">
+                            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600" alt="Irrigação sustentável">
+                            <div class="galeria-overlay">
+                                <h3>Irrigação Inteligente</h3>
+                                <p>Economia de água com tecnologia de ponta</p>
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 4: INDÚSTRIA LIMPA COM TIMELINE -->
+        <section id="industria" class="section industria">
+            <div class="container">
+                <h2 class="titulo-secao"><i class="fas fa-industry"></i> INDÚSTRIA LIMPA</h2>
+                <div class="timeline">
+                    <!-- Item 1 -->
+                    <div class="timeline-item" onclick="pulsarItem(this)">
+                        <div class="timeline-icone">
+                            <i class="fas fa-solar-panel"></i>
+                        </div>
+                        <div class="timeline-conteudo">
+                            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400" alt="Energia solar">
+                            <h3>Eficiência Energética</h3>
+                            <p>Substituição de combustíveis fósseis por biomassa e energia solar</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item" onclick="pulsarItem(this)">
+                        <div class="timeline-icone">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <div class="timeline-conteudo">
+                            <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400" alt="Logística reversa">
+                            <h3>Logística Reversa</h3>
+                            <p>Empresas recolhem embalagens pós-consumo</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item" onclick="pulsarItem(this)">
+                        <div class="timeline-icone">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <div class="timeline-conteudo">
+                            <img src="https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400" alt="Tratamento de água">
+                            <h3>Tratamento de Efluentes</h3>
+                            <p>Água usada retorna limpa aos rios</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 5: FATOR HUMANO COM CARDS DE EQUIPE -->
+        <section id="humano" class="section humano">
+            <div class="container">
+                <h2 class="titulo-secao"><i class="fas fa-users"></i> FATOR HUMANO E A CLT</h2>
+                <div class="equipe-grid">
+                    <div class="equipe-card" onclick="virarCardEquipe(this)">
+                        <div class="equipe-card-inner">
+                            <div class="equipe-frente">
+                                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=400" alt="Segurança do trabalho">
+                                <h3>🛡️ Segurança</h3>
+                            </div>
+                            <div class="equipe-tras">
+                                <p>Cumprimento das NRs da CLT protege a saúde do funcionário</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="equipe-card" onclick="virarCardEquipe(this)">
+                        <div class="equipe-card-inner">
+                            <div class="equipe-frente">
+                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400" alt="Direitos trabalhistas">
+                                <h3>⚖️ Direitos</h3>
+                            </div>
+                            <div class="equipe-tras">
+                                <p>Respeito à jornada e treinamento previnem desastres ambientais</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="equipe-card" onclick="virarCardEquipe(this)">
+                        <div class="equipe-card-inner">
+                            <div class="equipe-frente">
+                                <img src="https://images.unsplash.com/photo-1517048676731-d65c936d4c83?w=400" alt="Trabalho decente">
+                                <h3>🤝 Trabalho Decente</h3>
+                            </div>
+                            <div class="equipe-tras">
+                                <p>Equilíbrio ambiental caminha com dignidade do trabalhador</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 6: TECNOLOGIA COM CARDS INOVADORES -->
+        <section id="tecnologia" class="section tecnologia">
+            <div class="container">
+                <h2 class="titulo-secao"><i class="fas fa-microchip"></i> TECNOLOGIA E INOVAÇÃO</h2>
+                <div class="tecnologia-showcase">
+                    <div class="tecnologia-card" onclick="ativarNeon(this)">
+                        <div class="tecnologia-icone">
+                            <i class="fas fa-bug"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=400" alt="Controle biológico">
+                        <h3>Biopesticidas</h3>
+                        <p>Insetos "do bem" substituem químicos pesados</p>
+                        <div class="neon-border"></div>
+                    </div>
+
+                    <div class="tecnologia-card" onclick="ativarNeon(this)">
+                        <div class="tecnologia-icone">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1497440001374-f2692b3f642b?w=400" alt="Biogás">
+                        <h3>Energia Renovável</h3>
+                        <p>Paraná líder em biogás com dejetos da suinocultura</p>
+                        <div class="neon-border"></div>
+                    </div>
+
+                    <div class="tecnologia-card" onclick="ativarNeon(this)">
+                        <div class="tecnologia-icone">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=400" alt="Automação">
+                        <h3>Agricultura 4.0</h3>
+                        <p>Robôs e IA otimizando a produção sustentável</p>
+                        <div class="neon-border"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 7: CONCLUSÃO COM EFEITO PARALLAX -->
+        <section id="conclusao" class="section conclusao">
+            <div class="parallax-footer"></div>
+            <div class="container">
+                <h2 class="titulo-secao"><i class="fas fa-check-double"></i> CONCLUSÃO</h2>
+                <div class="conclusao-cards">
+                    <div class="conclusao-card" onclick="choverConfeitos(this)">
+                        <i class="fas fa-flask"></i>
+                        <p>O equilíbrio é possível através da ciência, fiscalização e consciência</p>
+                    </div>
+
+                    <div class="conclusao-card" onclick="choverConfeitos(this)">
+                        <i class="fas fa-coins"></i>
+                        <p>Reduzir a poluição é investimento em eficiência</p>
+                    </div>
+
+                    <div class="conclusao-card" onclick="choverConfeitos(this)">
+                        <i class="fas fa-graduation-cap"></i>
+                        <p>Nós, estudantes, somos o futuro da sustentabilidade</p>
+                    </div>
+                </div>
+
+                <!-- ASSINATURA COM EFEITO -->
+                <div class="assinatura-final">
+                    <img src="https://images.unsplash.com/photo-1527525443983-6e60c75fff46?w=200" alt="Estudantes" class="img-assinatura">
+                    <p class="texto-assinatura">2º ano Ensino Médio - Construindo um futuro sustentável 🌿</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL PARA ZOOM DE IMAGENS -->
+    <div id="modal" class="modal" onclick="fecharModal()">
+        <span class="fechar-modal">&times;</span>
+        <img class="modal-conteudo" id="modal-imagem">
+        <div id="modal-legenda"></div>
+    </div>
+
+    <!-- BOTÃO FLUTUANTE DE VOLTAR AO TOPO -->
+    <button id="btnTopo" class="btn-topo" onclick="voltarAoTopo()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <footer class="rodape">
+        <div class="redes-sociais">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p>🌱 Trabalho escolar - Sustentabilidade no Paraná | 2º ano Ensino Médio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
